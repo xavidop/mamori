@@ -25,7 +25,7 @@ require (
 	github.com/go-playground/validator/v10 v10.30.6 // indirect
 	github.com/go-viper/mapstructure/v2 v2.5.0 // indirect
 	github.com/leodido/go-urn v1.5.0 // indirect
-	github.com/redis/go-redis/v9 v9.23.0 // indirect
+	github.com/redis/go-redis/v9 v9.24.0 // indirect
 	github.com/splitio/go-client/v6 v6.10.0
 	github.com/splitio/go-split-commons/v9 v9.1.0 // indirect
 	github.com/stretchr/objx v0.5.3 // indirect
