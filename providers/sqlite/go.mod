@@ -5,7 +5,7 @@ go 1.26.11
 require (
 	github.com/fsnotify/fsnotify v1.10.1
 	github.com/xavidop/mamori v0.1.0
-	modernc.org/sqlite v1.63.0
+	modernc.org/sqlite v1.64.0
 )
 
 require (
