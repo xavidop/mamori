@@ -3,7 +3,7 @@ module github.com/xavidop/mamori/providers/redis
 go 1.26.11
 
 require (
-	github.com/redis/go-redis/v9 v9.24.0
+	github.com/redis/go-redis/v9 v9.24.1
 	github.com/xavidop/mamori v0.1.0
 )
 
