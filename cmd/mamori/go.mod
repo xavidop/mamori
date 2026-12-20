@@ -1,6 +1,6 @@
 module github.com/xavidop/mamori/cmd/mamori
 
-go 1.26.11
+go 1.27.0
 
 replace github.com/xavidop/mamori => ../..
 

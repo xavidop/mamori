@@ -1,17 +1,11 @@
 module github.com/xavidop/mamori/providers/split
 
-go 1.26.11
+go 1.27.0
 
 require (
+	github.com/splitio/go-client/v6 v6.10.0
 	github.com/splitio/go-toolkit/v5 v5.6.0
 	github.com/xavidop/mamori v0.1.0
-)
-
-require (
-	github.com/pelletier/go-toml/v2 v2.4.3 // indirect
-	github.com/twmb/murmur3 v1.1.8 // indirect
-	go.uber.org/atomic v1.12.0 // indirect
-	go.yaml.in/yaml/v3 v3.0.6 // indirect
 )
 
 require (
@@ -25,12 +19,15 @@ require (
 	github.com/go-playground/validator/v10 v10.30.6 // indirect
 	github.com/go-viper/mapstructure/v2 v2.5.0 // indirect
 	github.com/leodido/go-urn v1.5.0 // indirect
+	github.com/pelletier/go-toml/v2 v2.4.3 // indirect
 	github.com/redis/go-redis/v9 v9.24.1 // indirect
-	github.com/splitio/go-client/v6 v6.10.0
 	github.com/splitio/go-split-commons/v9 v9.1.0 // indirect
 	github.com/stretchr/objx v0.5.3 // indirect
 	github.com/stretchr/testify v1.12.1 // indirect
+	github.com/twmb/murmur3 v1.1.8 // indirect
+	go.uber.org/atomic v1.12.0 // indirect
 	go.uber.org/goleak v1.3.0 // indirect
+	go.yaml.in/yaml/v3 v3.0.6 // indirect
 	golang.org/x/crypto v0.61.0 // indirect
 	golang.org/x/exp v0.0.0-20260908205506-85c1c2202aba // indirect
 	golang.org/x/sync v0.25.0 // indirect
