@@ -556,6 +556,7 @@ func TestSSEStreamLeavesNoGoroutineBehind(t *testing.T) {
 		_ = s.Close()
 	}
 
+	ts.CloseClientConnections()
 	settle(t)
 	if after := runtime.NumGoroutine(); after > before+2 {
 		t.Fatalf("goroutines grew from %d to %d across 50 streams", before, after)
