@@ -116,7 +116,7 @@ jobs:
         # and the timeout lives in .golangci.yml (run.timeout).
         uses: golangci/golangci-lint-action@v9
         with:
-          version: v2.12.2
+          version: v2.13.0
           working-directory: ${{ matrix.dir }}
 
   # The Linux test matrix above cannot see a break in the platform-specific
