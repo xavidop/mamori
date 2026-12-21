@@ -1,7 +1,7 @@
 // The repository's own tooling: not part of a release, and never imported.
 module github.com/xavidop/mamori/internal/tools
 
-go 1.26.11
+go 1.27.0
 
 require (
 	github.com/stretchr/testify v1.12.1

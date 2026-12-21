@@ -1,6 +1,6 @@
 module github.com/xavidop/mamori/providers/vault
 
-go 1.26.11
+go 1.27.0
 
 require (
 	github.com/hashicorp/vault/api v1.23.0

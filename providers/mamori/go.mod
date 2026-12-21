@@ -1,6 +1,6 @@
 module github.com/xavidop/mamori/providers/mamori
 
-go 1.26.11
+go 1.27.0
 
 require (
 	github.com/xavidop/mamori v0.1.0

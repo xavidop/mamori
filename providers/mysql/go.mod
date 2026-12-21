@@ -1,6 +1,6 @@
 module github.com/xavidop/mamori/providers/mysql
 
-go 1.26.11
+go 1.27.0
 
 require (
 	github.com/go-sql-driver/mysql v1.11.0

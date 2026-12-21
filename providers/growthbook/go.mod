@@ -1,9 +1,9 @@
 module github.com/xavidop/mamori/providers/growthbook
 
-go 1.26.11
+go 1.27.0
 
 require (
-	github.com/growthbook/growthbook-golang v0.8.0
+	github.com/growthbook/growthbook-golang v0.9.0
 	github.com/xavidop/mamori v0.1.0
 )
 

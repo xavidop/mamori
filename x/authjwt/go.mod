@@ -1,10 +1,11 @@
 module github.com/xavidop/mamori/x/authjwt
 
-go 1.26.11
+go 1.27.0
 
-require github.com/xavidop/mamori v0.1.0
-
-require github.com/pelletier/go-toml/v2 v2.4.3 // indirect
+require (
+	github.com/golang-jwt/jwt/v5 v5.4.0
+	github.com/xavidop/mamori v0.1.0
+)
 
 require (
 	github.com/fsnotify/fsnotify v1.10.1 // indirect
@@ -13,9 +14,9 @@ require (
 	github.com/go-playground/universal-translator v0.18.2 // indirect
 	github.com/go-playground/validator/v10 v10.30.6 // indirect
 	github.com/go-viper/mapstructure/v2 v2.5.0 // indirect
-	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/kr/text v0.2.0 // indirect
 	github.com/leodido/go-urn v1.5.0 // indirect
+	github.com/pelletier/go-toml/v2 v2.4.3 // indirect
 	golang.org/x/crypto v0.61.0 // indirect
 	golang.org/x/sys v0.51.0 // indirect
 	golang.org/x/text v0.45.0 // indirect
