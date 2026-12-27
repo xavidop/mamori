@@ -15,7 +15,7 @@
     "@fontsource-variable/bricolage-grotesque": "^5.3.2",
     "@fontsource-variable/inter": "^5.3.2",
     "@fontsource-variable/jetbrains-mono": "^5.3.1",
-    "astro": "^7.5.2",
+    "astro": "^7.5.3",
     "mermaid": "^13.0.0",
     "unist-util-visit": "^5.2.0"
   }
